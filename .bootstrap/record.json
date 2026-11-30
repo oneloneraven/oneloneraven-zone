@@ -10,6 +10,8 @@
     "apex_redirect": true,
     "owner_org": true
   },
-  "skipped": {},
+  "skipped": {
+    "manual:core:2": "Organisation board-sync App and secret already exist and are visible to all repositories"
+  },
   "exceptions": []
 }
