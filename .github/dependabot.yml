@@ -15,7 +15,7 @@ updates:
           - "patch"
   # Probe for project-bootstrap#175: does the opentofu updater refresh a lock file's hashes? Removed once answered.
   - package-ecosystem: "opentofu"
-    directory: "/dependabot-probe/opentofu"
+    directory: "/docs/dependabot-probe/opentofu"
     schedule:
       interval: "daily"
     labels:
