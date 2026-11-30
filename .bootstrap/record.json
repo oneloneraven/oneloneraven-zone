@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "modules": [
+    "core",
+    "cloudflare-tofu-base",
+    "cloudflare-zone"
+  ],
+  "visibility": "public",
+  "flags": {
+    "apex_redirect": true,
+    "owner_org": true
+  },
+  "skipped": {},
+  "exceptions": []
+}
