@@ -13,4 +13,3 @@ updates:
         update-types:
           - "minor"
           - "patch"
-  # Probe for project-bootstrap#175: does the opentofu updater refresh a lock file's hashes? Removed once answered.
